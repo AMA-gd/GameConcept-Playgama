@@ -1,1 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Концепт игр</title>
+    <style>
+        /* Базовые настройки и темная тема */
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+            background: #0d1117; 
+            color: #c9d1d9; 
+            margin: 0; 
+            padding: 30px; 
+        }
+        
+        /* Контейнер для центрирования контента */
+        .container { 
+            max-width: 800px; 
+            margin: 0 auto; 
+            background: #161b22; 
+            padding: 30px; 
+            border-radius: 16px; 
+            border: 1px solid #30363d; 
+            box-shadow: 0 8px 24px rgba(0,0,0,0.3); 
+            text-align: center;
+        }
+
+        /* --- ОТСТУПЫ 30px ПОВСЮДУ --- */
+        h1 { color: #f0f6fc; font-size: 32px; margin-top: 0; margin-bottom: 30px; }
+        h2 { color: #f0f6fc; font-size: 24px; margin-top: 30px; margin-bottom: 30px; }
+        .images-wrapper { margin-bottom: 30px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        .description { margin-bottom: 30px; font-size: 16px; color: #8b949e; line-height: 1.6; text-align: left; }
+        .divider { height: 1px; background-color: #30363d; border: none; margin: 30px 0; }
+
+        /* Стили для картинок */
+        .images-wrapper img {
+            display: block;
+            border-radius: 12px;
+            border: 1px solid #30363d;
+            object-fit: cover;
+        }
+        
+        /* Если 2 картинки — они делят ширину пополам */
+        .img-half { width: calc(50% - 10px); max-width: 100%; }
+        
+        /* Если 1 картинка — она на всю ширину */
+        .img-full { width: 100%; max-width: 100%; }
+
+        /* --- СТИЛИ ДЛЯ СПИСКОВ И ПОДЗАГОЛОВКОВ (СПОСОБ 1) --- */
+        .description h3 {
+            color: #f0f6fc;       /* Светлый цвет для подзаголовка */
+            font-size: 18px;      /* Чуть меньше основного текста */
+            margin-top: 0;
+            margin-bottom: 15px;  /* Отступ до списка */
+            text-align: left;     /* Жестко прижимаем к левому краю */
+        }
+        .description ul, .description ol {
+            padding-left: 20px;   /* Отступ слева для маркеров/цифр */
+            margin-top: 0;
+            margin-bottom: 15px;  /* Отступ после списка */
+            text-align: left;     /* Жестко прижимаем к левому краю */
+        }
+        .description li {
+            margin-bottom: 10px;  /* Расстояние между пунктами списка */
+            text-align: left;     /* Жестко прижимаем к левому краю */
+        }
+        .description li:last-child {
+            margin-bottom: 0;     /* Убираем отступ у последнего пункта */
+        }
+        
+        /* Адаптация для мобильных телефонов */
+        @media (max-width: 600px) {
+            .img-half { width: 100%; }
+            
+            /* Немного уменьшаем отступ списка на узких экранах, 
+               чтобы текст занимал больше места по ширине */
+            .description ul, .description ol {
+                padding-left: 15px; 
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <!-- ================= ГЛАВНЫЙ ЗАГОЛОВОК ================= -->
+        <h1>Концепт игр</h1>
+
+        <!-- ================= БЛОК 1 ================= -->
+        <div class="item-block">
+            <h2>Blade Bot</h2>
+            
+            <div class="images-wrapper">
+                <img src="https://github.com/AMA-gd/Game-concept/releases/download/1.0/1.1.jpg" alt="Описание" class="img-full">
+                <img src="https://github.com/AMA-gd/Game-concept/releases/download/1.0/1.2.jpg" alt="Описание" class="img-full">
+            </div>
+            
+            <div class="description">
+                <h3>Динамичный раннер-боевик со свайп-управлением.</h3>
+                <ul>
+                    <li><strong>Полоса препятствий.</strong> Своевременные свайпы вверх для прыжка через пропасть, а также вбок или вниз для уничтожения преград.</li>
+                    <li><strong>Эффектные сражения.</strong> В момент удара перед игроком появляется меч с анимацией взмаха.</li>
+                    <li><strong>Динамичные враги.</strong> Появляются случайно и атакуют с определённой периодичностью. Чтобы избежать урона и нанести ответный удар, необходимо поймать темп их атак.</li>
+                    <li><strong>Эпические боссы.</strong> Сражения состоят из двух стадий:
+                        <ol>
+                            <li>Атака: игрок должен отбивать летящие в него снаряды.</li>
+                            <li>Перезарядка: босс уязвим, и игрок непрерывно наносит ему урон.</li>
+                        </ol>
+                    </li>
+                </ul>
+            </div>
+            <hr class="divider">
+        </div>
+
+        <!-- ================= БЛОК 2 ================= -->
+        <div class="item-block">
+            <h2>Flock Shock</h2>
+            
+            <div class="images-wrapper">
+                <img src="https://github.com/AMA-gd/Game-concept/releases/download/1.0/2.1.jpg" alt="Описание" class="img-full">
+                <img src="https://github.com/AMA-gd/Game-concept/releases/download/1.0/2.2.jpg" alt="Описание" class="img-full">
+            </div>
+            
+            <div class="description">
+                <h3>Минималистичный тактический экшен в реальном времени.</h3>
+                <ul>
+                    <li><strong>Управление отрядом.</strong> Командование группой бойцов происходит в реальном времени.</li>
+                    <li><strong>Синхронные потери.</strong> При столкновении с вражеским отрядом обе стороны равномерно теряют одинаковое количество юнитов.</li>
+                    <li><strong>Прокачка через бой.</strong> Уничтожение противников заполняет шкалу опыта и повышает ваш уровень.</li>
+                    <li><strong>Рост численности.</strong> Каждый новый уровень увеличивает максимальный лимит бойцов в вашем отряде.</li>
+                    <li><strong>Точки интереса.</strong> Особые зоны на карте позволяют:
+                        <ul>
+                            <li>Восстановить численность отряда;</li>
+                            <li>Повысить скорость передвижения;</li>
+                            <li>Получить удвоенный запас здоровья.</li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+            <hr class="divider">
+        </div>
+
+        <!-- ================= БЛОК 3 ================= -->
+        <div class="item-block">
+            <h2>Iron Sport</h2>
+            
+            <div class="images-wrapper">
+                <img src="https://github.com/AMA-gd/Game-concept/releases/download/1.0/3.1.jpg" alt="Описание" class="img-full">
+                <img src="https://github.com/AMA-gd/Game-concept/releases/download/1.0/3.2.jpg" alt="Описание" class="img-full">
+            </div>
+            
+            <div class="description">
+                <h3>Динамичный командный авто-футбол с элементами боевых гонок.</h3>
+                <ul>
+                    <li><strong>Формирование команды:</strong> Соберите собственный уникальный отряд из разнообразных автомобилей.</li>
+                    <li><strong>Разделение по классам:</strong> Выбирайте машины под свою тактику: тяжёлые, средние или лёгкие.</li>
+                    <li><strong>Управление мячом:</strong> Направляйте мяч не только корпусом автомобиля, но и специальным оборудованием: пушками, магнитами и ускорителями.</li>
+                    <li><strong>Тактическое минирование:</strong> Используйте различные разновидности мин, чтобы сдерживать и уничтожать команду соперника.</li>
+                    <li><strong>Внутриигровой магазин:</strong> Приобретайте новые автомобили и улучшенное оборудование для усиления своей команды.</li>
+                </ul>
+            </div>
+            <hr class="divider">
+        </div>
+
+   </div> <!-- Закрывающий тег для .container -->
+</body>
+</html>
+
 
